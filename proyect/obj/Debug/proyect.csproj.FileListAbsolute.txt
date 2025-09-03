@@ -1,0 +1,8 @@
+C:\Users\UCLAB526\source\repos\proyect\proyect\bin\Debug\proyect.exe.config
+C:\Users\UCLAB526\source\repos\proyect\proyect\bin\Debug\proyect.exe
+C:\Users\UCLAB526\source\repos\proyect\proyect\bin\Debug\proyect.pdb
+C:\Users\UCLAB526\source\repos\proyect\proyect\obj\Debug\proyect.csproj.AssemblyReference.cache
+C:\Users\UCLAB526\source\repos\proyect\proyect\obj\Debug\proyect.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB526\source\repos\proyect\proyect\obj\Debug\proyect.exe
+C:\Users\UCLAB526\source\repos\proyect\proyect\obj\Debug\proyect.pdb
+C:\Users\UCLAB526\source\repos\proyect\proyect\obj\Debug\proyect.exe.config
